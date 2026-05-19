@@ -15,3 +15,19 @@ var v =14;
 
 v+=45;
 console.log(v)
+
+//Question
+
+var math = Number(prompt("Enter marks"));
+var physics = Number(prompt("Enter marks"));
+var chemistry = Number(prompt("Enter marks"));
+
+var average = (math +physics+chemistry)/3;
+
+if(average>=85){
+    console.log("You can get scholarship")
+}
+
+else{
+    console.log("Not eligible")
+}
