@@ -31,3 +31,6 @@ if(average>=85){
 else{
     console.log("Not eligible")
 }
+
+
+console.log(54>45?"Hello":" Bye")
