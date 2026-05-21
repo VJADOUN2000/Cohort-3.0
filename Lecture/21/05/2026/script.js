@@ -7,3 +7,12 @@ while(a<num){
     }
     a++;
 }
+
+
+///do-while
+
+var b =11
+do{
+    console.log("Hello do")
+}while(b<10)
+    
