@@ -1,7 +1,9 @@
 var a= [45, "hello", false]
 
+var arr =["ajay","chintu","vijay"]
+
 console.log(a);
 
-a.forEach(function(){
-    console.log("Hello ForEach");
+arr.forEach(function(val,index){
+    console.log(val, index);
 })
