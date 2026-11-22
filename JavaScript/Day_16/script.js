@@ -1,9 +1,17 @@
-var a= [45, "hello", false]
+var a= [45, 75,42,96]
 
 var arr =["ajay","chintu","vijay"]
 
 console.log(a);
 
-arr.forEach(function(val,index){
+sum =0;
+
+a.forEach(function(val,index){
+    sum += val;
     console.log(val, index);
 })
+
+console.log(sum);
+
+// ForEach - iteration
+
